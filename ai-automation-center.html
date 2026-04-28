@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Automation Center | Seagate Legal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,wght@0,500;0,600;1,500&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#ffb3b6",
+                      "on-background": "#0b1c30",
+                      "on-secondary-fixed": "#00201d",
+                      "on-error-container": "#93000a",
+                      "on-secondary-fixed-variant": "#005049",
+                      "inverse-primary": "#bec6e0",
+                      "surface-dim": "#cbdbf5",
+                      "primary": "#000000",
+                      "surface-container-high": "#dce9ff",
+                      "on-surface": "#0b1c30",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#565e74",
+                      "surface-container-low": "#eff4ff",
+                      "outline-variant": "#c6c6cd",
+                      "primary-container": "#131b2e",
+                      "tertiary-container": "#40000c",
+                      "surface-variant": "#d3e4fe",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#006f66",
+                      "on-surface-variant": "#45464d",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f8f9ff",
+                      "secondary-container": "#86f2e4",
+                      "inverse-surface": "#213145",
+                      "tertiary-fixed": "#ffdada",
+                      "inverse-on-surface": "#eaf1ff",
+                      "background": "#f8f9ff",
+                      "on-primary-fixed": "#131b2e",
+                      "surface-container": "#e5eeff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#6bd8cb",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#006a61",
+                      "primary-fixed": "#dae2fd",
+                      "secondary-fixed": "#89f5e7",
+                      "on-tertiary-container": "#f83256",
+                      "outline": "#76777d",
+                      "on-tertiary-fixed-variant": "#920028",
+                      "on-primary-container": "#7c839b",
+                      "tertiary": "#000000",
+                      "primary-fixed-dim": "#bec6e0",
+                      "surface": "#f8f9ff",
+                      "on-tertiary-fixed": "#40000c",
+                      "on-primary-fixed-variant": "#3f465c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "48px",
+                      "unit": "4px",
+                      "list-item-padding": "12px 16px",
+                      "gutter": "24px",
+                      "container-margin": "32px"
+              },
+              "fontFamily": {
+                      "data-label": ["Space Grotesk"],
+                      "code-stat": ["Space Grotesk"],
+                      "title-sm": ["Inter"],
+                      "headline-md": ["Newsreader"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Newsreader"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "data-label": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "code-stat": ["14px", {"lineHeight": "16px", "fontWeight": "700"}],
+                      "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .risk-pill {
+            padding: 2px 8px;
+            border-radius: 9999px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden antialiased">
+<aside class="flex flex-col fixed left-0 top-0 h-full py-6 px-4 z-40 bg-slate-50 border-r border-slate-200 w-64 hidden md:flex">
+<div class="mb-10 px-2">
+<h1 class="text-lg font-black text-slate-900">Seagate AI</h1>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Legal Intelligence</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium transition-all active:scale-95 duration-150" href="index.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium transition-all active:scale-95 duration-150" href="bulletin-feed.html">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span>Bulletin Feed</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium transition-all active:scale-95 duration-150" href="impact-analysis.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Impact Analysis</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-white text-slate-900 shadow-sm border border-slate-200 rounded-md font-sans text-sm font-medium transition-all active:scale-95 duration-150" href="ai-automation-center.html">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+<span>AI Automation Center</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium transition-all active:scale-95 duration-150" href="tracker.html">
+<span class="material-symbols-outlined" data-icon="radar">radar</span>
+<span>Tracker</span>
+</a>
+</nav>
+<button class="mt-4 mb-8 w-full py-2.5 bg-primary text-on-primary rounded-md text-sm font-semibold shadow-lg hover:opacity-90 transition-opacity">New Analysis</button>
+<div class="pt-6 border-t border-slate-200 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md font-sans text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Support</span>
+</a>
+</div>
+</aside>
+<main class="md:ml-64 min-h-screen">
+<header class="flex justify-between items-center w-full px-6 py-3 h-16 sticky top-0 z-30 bg-white border-b border-slate-200">
+<div class="flex items-center gap-4">
+<h2 class="font-serif text-lg font-semibold tracking-tight text-slate-900">AI Automation Center</h2>
+<div class="hidden lg:flex items-center gap-1 ml-6 border-l border-slate-200 pl-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-xs font-data-label text-on-surface-variant uppercase">Live Regulatory Pulse</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-1.5 bg-slate-50 border-none rounded-full text-sm w-64 focus:ring-1 focus:ring-secondary" placeholder="Search regulations..." type="text"/>
+</div>
+<button class="p-2 text-slate-500 hover:bg-slate-50 transition-colors rounded-full relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+</button>
+<div class="w-8 h-8 rounded-full bg-slate-200 overflow-hidden border border-slate-300">
+<span class="material-symbols-outlined w-full h-full flex items-center justify-center text-slate-400" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</header>
+<div class="p-6 max-w-[1400px] mx-auto space-y-8">
+<!-- Header & Governance Toggle -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="font-headline-md text-headline-md text-slate-900">AI Automation Center</h2>
+<p class="font-body-sm text-body-sm text-slate-500 mt-1">Operational control for firm-wide legal intelligence.</p>
+</div>
+<div class="bg-white border border-slate-200 p-1 rounded-xl flex items-center shadow-sm">
+<button class="px-4 py-2 text-xs font-semibold rounded-lg bg-slate-100 text-slate-900 border border-slate-200 flex items-center">
+<span class="material-symbols-outlined mr-2 text-base">public</span>
+                    Public Models
+                </button>
+<button class="px-4 py-2 text-xs font-semibold rounded-lg text-slate-500 hover:text-teal-600 transition-colors flex items-center">
+<span class="material-symbols-outlined mr-2 text-base" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+                    Private Secure Models
+                </button>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<!-- AI Skills Library (Bento Style) -->
+<section class="col-span-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-title-sm text-title-sm text-slate-900 flex items-center">
+<span class="material-symbols-outlined mr-2 text-teal-600">deployed_code</span>
+                        AI Skills Library
+                    </h3>
+<button class="text-xs font-semibold text-teal-700 hover:underline">View All Protocols</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Skill Card 1 -->
+<div class="bg-white border border-slate-200 p-5 rounded-xl hover:border-teal-200 transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-slate-50 rounded-lg">
+<span class="material-symbols-outlined text-slate-700">summarize</span>
+</div>
+<span class="risk-pill bg-teal-50 text-teal-700">ACTIVE</span>
+</div>
+<h4 class="font-title-sm text-slate-900 mb-1">Regulatory Summarizer</h4>
+<p class="text-xs text-slate-500 mb-4">Processes global legislative changes into executive briefs.</p>
+<div class="grid grid-cols-2 gap-4 border-t border-slate-50 pt-4">
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Model Engine</p>
+<p class="text-xs font-code-stat text-slate-700">Gemini 1.5 Pro</p>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Accuracy</p>
+<p class="text-xs font-code-stat text-teal-600">98.4%</p>
+</div>
+</div>
+</div>
+<!-- Skill Card 2 -->
+<div class="bg-white border border-slate-200 p-5 rounded-xl hover:border-teal-200 transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-slate-50 rounded-lg">
+<span class="material-symbols-outlined text-slate-700">security</span>
+</div>
+<span class="risk-pill bg-teal-50 text-teal-700">ACTIVE</span>
+</div>
+<h4 class="font-title-sm text-slate-900 mb-1">PII Masking Protocol</h4>
+<p class="text-xs text-slate-500 mb-4">Automated redacting of personal data in discovery documents.</p>
+<div class="grid grid-cols-2 gap-4 border-t border-slate-50 pt-4">
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Model Engine</p>
+<p class="text-xs font-code-stat text-slate-700">GPT-4o (Private)</p>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Recall</p>
+<p class="text-xs font-code-stat text-teal-600">99.9%</p>
+</div>
+</div>
+</div>
+<!-- Skill Card 3 -->
+<div class="bg-white border border-slate-200 p-5 rounded-xl border-dashed opacity-80">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-amber-50 rounded-lg">
+<span class="material-symbols-outlined text-amber-700">analytics</span>
+</div>
+<span class="risk-pill bg-amber-50 text-amber-700">TESTING</span>
+</div>
+<h4 class="font-title-sm text-slate-900 mb-1">Risk Assessment Engine</h4>
+<p class="text-xs text-slate-500 mb-4">Heuristic scoring of vendor contract liability clauses.</p>
+<div class="grid grid-cols-2 gap-4 border-t border-slate-50 pt-4">
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Model Engine</p>
+<p class="text-xs font-code-stat text-slate-700">Claude 3.5 Sonnet</p>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Human Appr.</p>
+<p class="text-xs font-code-stat text-amber-600">82.1%</p>
+</div>
+</div>
+</div>
+<!-- Add Skill Card -->
+<div class="bg-slate-50 border border-slate-200 p-5 rounded-xl border-dashed flex flex-col items-center justify-center text-center cursor-pointer hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-3xl text-slate-400 mb-2">add_circle</span>
+<p class="font-title-sm text-slate-500">Deploy New Skill</p>
+<p class="text-[10px] text-slate-400 uppercase font-data-label mt-1">Template Library Available</p>
+</div>
+</div>
+<!-- Prompt Ops Workspace -->
+<div class="mt-8">
+<h3 class="font-title-sm text-title-sm text-slate-900 mb-4 flex items-center">
+<span class="material-symbols-outlined mr-2 text-teal-600">terminal</span>
+                        Prompt Ops Workspace
+                    </h3>
+<div class="bg-slate-900 rounded-xl overflow-hidden shadow-xl">
+<div class="flex border-b border-slate-800">
+<button class="px-6 py-3 text-xs font-bold font-data-label text-slate-400 border-r border-slate-800 bg-slate-950">LIVE: V.2.4.1</button>
+<button class="px-6 py-3 text-xs font-bold font-data-label text-teal-400 border-r border-slate-800">DRAFT: V.2.5.0-BETA</button>
+<div class="flex-1"></div>
+<button class="px-4 py-3 text-xs font-bold font-data-label text-slate-500 hover:text-white transition-colors">COMPARE DIFF</button>
+</div>
+<div class="p-6 font-mono text-xs leading-relaxed grid grid-cols-2 gap-6">
+<div class="space-y-4">
+<div class="text-slate-500 select-none">// SYSTEM INSTRUCTION</div>
+<div class="text-slate-300">
+                                    You are an expert legal counsel. Analyze the provided contract for high-risk indemnity clauses.
+                                    <span class="text-teal-400">Identify all instances where Seagate is liable for indirect damages.</span>
+</div>
+</div>
+<div class="space-y-4 border-l border-slate-800 pl-6">
+<div class="text-slate-500 select-none">// DRAFT MODIFICATION</div>
+<div class="text-slate-300">
+                                    You are an expert legal counsel. Analyze the provided contract for high-risk indemnity clauses. 
+                                    <span class="text-amber-400 underline">Identify all instances where Seagate is liable for indirect or consequential damages.</span> 
+                                    Prioritize EU-jurisdiction specific phrasing.
+                                </div>
+</div>
+</div>
+<div class="bg-slate-800/50 p-4 flex justify-between items-center">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-teal-500 text-sm mr-2">verified</span>
+<span class="text-[10px] text-slate-400 uppercase font-data-label">Ready for deployment to Regulatory Summarizer</span>
+</div>
+<button class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-colors">Deploy Version</button>
+</div>
+</div>
+</div>
+</section>
+<!-- HITL Queue (Side Column) -->
+<section class="col-span-4">
+<div class="bg-white border border-slate-200 rounded-xl shadow-sm h-full flex flex-col overflow-hidden">
+<div class="p-5 border-b border-slate-100 flex items-center justify-between">
+<h3 class="font-title-sm text-title-sm text-slate-900 flex items-center">
+<span class="material-symbols-outlined mr-2 text-error">p2p</span>
+                            HITL Queue
+                        </h3>
+<span class="bg-error-container text-on-error-container px-2 py-0.5 rounded text-[10px] font-bold font-data-label">5 URGENT</span>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar p-5 space-y-4">
+<!-- Queue Item 1 -->
+<div class="p-4 bg-slate-50 border border-slate-100 rounded-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-slate-500 font-data-label uppercase">EU AI ACT • ARTICLE 7</span>
+<span class="text-[10px] text-slate-400">12m ago</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">Review AI Summary: Compliance Paradox</h5>
+<p class="text-xs text-slate-600 mb-4 italic">"The automated summary suggests a 45% risk increase based on new amendments, but requires validation of Clause B..."</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg hover:bg-slate-50">Approve</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg hover:bg-black">Edit</button>
+</div>
+<button class="w-full mt-2 py-1.5 text-teal-700 text-[11px] font-bold hover:underline">Retrain Skill with Feedback</button>
+</div>
+<!-- Queue Item 2 -->
+<div class="p-4 bg-slate-50 border border-slate-100 rounded-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-slate-500 font-data-label uppercase">VENDOR: ORACLE</span>
+<span class="text-[10px] text-slate-400">1h ago</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">PII Masking Failure: Edge Case</h5>
+<p class="text-xs text-slate-600 mb-4">A legacy document format caused the PII engine to miss 3 instances of employee IDs.</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg hover:bg-slate-50">Approve</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg hover:bg-black">Edit</button>
+</div>
+</div>
+<!-- Queue Item 3 -->
+<div class="p-4 bg-slate-50 border border-slate-100 rounded-lg opacity-60">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-slate-500 font-data-label uppercase">POLICY: GDPR</span>
+<span class="text-[10px] text-slate-400">4h ago</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">Data Retention Logic Audit</h5>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg">Approve</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg">Edit</button>
+</div>
+</div>
+<div class="p-4 bg-slate-50 border border-slate-100 rounded-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-slate-500 font-data-label uppercase">ALGORITHM GOVERNANCE</span>
+<span class="text-[10px] text-slate-400">2h ago</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">Risk Score Override: High-Risk Algorithm</h5>
+<p class="text-xs text-slate-600 mb-4">Manual adjustment requested for predictive maintenance tool score due to recent dataset shift in EMEA region.</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg hover:bg-slate-50">Approve</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg hover:bg-black">Edit</button>
+</div>
+</div><div class="p-4 bg-slate-50 border border-slate-100 rounded-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-slate-500 font-data-label uppercase">VPC: US-EAST-1</span>
+<span class="text-[10px] text-slate-400">5h ago</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">Data Residency Audit: Lyve Cloud Egress</h5>
+<p class="text-xs text-slate-600 mb-4">Verification required for automated egress logs to ensure zero-knowledge processing for Client: GlobalCorp.</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg hover:bg-slate-50">Verify</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg hover:bg-black">Audit</button>
+</div>
+</div><div class="p-4 bg-red-50/50 border border-red-100 rounded-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-[10px] font-bold text-red-600 font-data-label uppercase">EU AI ACT • ANNEX VI</span>
+<span class="text-[10px] text-red-400">Just now</span>
+</div>
+<h5 class="text-sm font-semibold text-slate-900 mb-2">GPAI Capability Assessment</h5>
+<p class="text-xs text-slate-600 mb-4">Automated assessment flagged potential systemic risk in logic reasoning benchmarks for new foundation model.</p>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-1.5 bg-white border border-slate-200 text-slate-700 text-[11px] font-bold rounded-lg hover:bg-slate-50">Validate</button>
+<button class="py-1.5 bg-slate-900 text-white text-[11px] font-bold rounded-lg hover:bg-black">Review</button>
+</div>
+</div></div>
+<div class="p-5 border-t border-slate-100 bg-slate-50">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase font-data-label">Partner Engine</span>
+<div class="flex items-center mt-1">
+<div class="w-5 h-5 bg-teal-600 rounded-full flex items-center justify-center mr-2">
+<span class="material-symbols-outlined text-white text-xs" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="text-xs font-bold text-slate-900">Prompeteer.ai</span>
+</div>
+</div>
+<img alt="Prompeteer Logo" class="h-6 w-auto grayscale" data-alt="abstract geometric logo with sharp lines and tech aesthetic in deep slate and teal tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm7oxlwaJQPYjVlOFK6FiGPrpwBpibudMXPjdr6-BkI8cBXif6ES_qebN_TipE4K6JwYljDoK9EtcbEUKyIXXG15fo157j9jLEqYqbxg4hopgYYps4ZMHZl5tgtdb1h9uFYeFFHDoT_8c50b-NLsLyUJbdLVpkWZ9h79gbDWCP3qlCgAOjvK8h2FwpI2IRKAfa3lpVTDgWs4IRfZG0gVYjaMkzpgenkQW0jUHQLvtybjQsaMETDqU5i5KYmJMmtIgxfL95sVuVkw"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- System Governance Stats Footer -->
+<div class="mt-8 grid grid-cols-4 gap-6">
+<div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center">
+<div class="mr-4 text-teal-600">
+<span class="material-symbols-outlined text-3xl">cloud_sync</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Active Deployments</p>
+<p class="text-lg font-code-stat text-slate-900">14 Skills</p>
+</div>
+</div>
+<div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center">
+<div class="mr-4 text-slate-700">
+<span class="material-symbols-outlined text-3xl">speed</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Avg. Latency</p>
+<p class="text-lg font-code-stat text-slate-900">184ms</p>
+</div>
+</div>
+<div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center">
+<div class="mr-4 text-error">
+<span class="material-symbols-outlined text-3xl">gavel</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 uppercase font-data-label">Legal Oversight</p>
+<p class="text-lg font-code-stat text-slate-900">12% HITL</p>
+</div>
+</div>
+<div class="bg-slate-900 p-4 rounded-xl flex items-center">
+<div class="mr-4 text-teal-400">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-500 uppercase font-data-label">Sovereign Data</p>
+<p class="text-lg font-code-stat text-white">Encrypted</p>
+</div>
+</div>
+</div>
+</div>
+<footer class="px-6 py-12 text-center border-t border-slate-100">
+<h5 class="font-serif text-slate-400 text-sm italic">Seagate AI Legal Intelligence — Confidential Corporate Portal v3.4.1</h5>
+<div class="mt-4 flex justify-center gap-6 text-[10px] font-data-label uppercase text-slate-400 tracking-widest">
+<a class="hover:text-slate-900" href="#">Privacy Protocol</a>
+<a class="hover:text-slate-900" href="#">User Agreement</a>
+<a class="hover:text-slate-900" href="#">Security Specs</a>
+</div>
+</footer>
+</main>
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-white border-t border-slate-200 flex justify-around items-center z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="index.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="bulletin-feed.html">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="text-[10px] font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="impact-analysis.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="text-[10px] font-medium">Analysis</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-900" href="ai-automation-center.html">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+<span class="text-[10px] font-medium">Automation</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="tracker.html">
+<span class="material-symbols-outlined" data-icon="radar">radar</span>
+<span class="text-[10px] font-medium">Tracker</span>
+</a>
+</nav>
+<button class="fixed bottom-20 md:bottom-10 right-6 md:right-10 w-14 h-14 bg-secondary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add" data-weight="fill">add</span>
+</button>
+<!-- Financial Penalty Alert (Example) -->
+<div class="fixed bottom-16 md:bottom-0 left-0 right-0 bg-[#ba1a1a] text-white py-2 px-8 flex justify-between items-center z-50 md:left-64">
+<div class="flex items-center">
+<span class="material-symbols-outlined mr-3 text-xl">warning</span>
+<span class="text-xs font-bold uppercase tracking-widest font-data-label">Alert: EU Compliance Deadline (90 Days) - $1.4M Projected Exposure in Non-Sovereign Skills</span>
+</div>
+<button class="text-xs font-bold underline hover:no-underline">Migrate to Private Model</button>
+</div>
+</body></html>
